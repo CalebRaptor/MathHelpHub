@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Math Help Hub — Algebra to Calculus 3</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+
+  <!-- MathJax CDN for maths rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+
+  <style>
+    :root {
+      --bg-colour: #121212;
+      --text-colour: #eee;
+      --accent-colour: #4fc3f7;
+      --muted-colour: #bbb;
+      --card-bg: #1e1e1e;
+      --highlight-bg: #263238;
+      --border-radius: 8px;
+      --font-family: 'Roboto', sans-serif;
+      --transition-time: 0.3s;
+    }
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      background-color: var(--bg-colour);
+      color: var(--text-colour);
+      font-family: var(--font-family);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    a {
+      color: var(--accent-colour);
+      text-decoration: none;
+      transition: color var(--transition-time);
+    }
+    a:hover, a:focus {
+      color: #81d4fa;
+      outline: none;
+    }
+    h1, h2, h3, h4 {
+      color: var(--text-colour);
+      margin-bottom: 0.5rem;
+    }
+    p {
+      color: var(--text-colour);
+      margin-bottom: 1rem;
+    }
+    .container {
+      max-width: 900px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1rem;
+      flex-grow: 1;
+    }
+    header {
+      background: var(--card-bg);
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 {
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--accent-colour);
+      user-select: none;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      font-weight: 500;
+    }
+    nav ul li a {
+      color: var(--muted-colour);
+      font-size: 1rem;
+      transition: color var(--transition-time);
+    }
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: var(--accent-colour);
+      font-weight: 700;
+    }
+    section.card {
+      background: var(--card-bg);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.7);
+    }
+    button, input[type="submit"] {
+      background: var(--accent-colour);
+      border: none;
+      padding: 0.7rem 1.2rem;
+      color: #121212;
+      font-weight: 700;
+      border-radius: var(--border-radius);
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background var(--transition-time);
+    }
+    button:hover, input[type="submit"]:hover {
+      background: #81d4fa;
+    }
+    form label {
+      display: block;
+      margin-bottom: 0.4rem;
+      color: var(--text-colour);
+      font-weight: 600;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 0.6rem;
+      border-radius: var(--border-radius);
+      border: 1px solid #444;
+      background: var(--highlight-bg);
+      color: var(--text-colour);
+      margin-bottom: 1rem;
+      font-size: 1rem;
+      font-family: var(--font-family);
+      resize: vertical;
+      transition: border-color var(--transition-time);
+    }
+    form input:focus, form textarea:focus {
+      outline: none;
+      border-color: var(--accent-colour);
+    }
+    ul {
+      list-style: none;
+      padding-left: 1rem;
+      color: var(--muted-colour);
+    }
+    ul li {
+      margin-bottom: 0.6rem;
+      color: var(--text-colour);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: var(--muted-colour);
+      border-top: 1px solid #333;
+      background: var(--card-bg);
+      user-select: none;
+    }
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Math Help Hub</h1>
+  <nav>
+    <ul id="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#topics">Topics</a></li>
+      <li><a href="#interactive-tools">Tools</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#glossary">Glossary</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section id="home" class="card">
+    <h2>Welcome to Math Help Hub</h2>
+    <p>Your free online resource for mastering mathematics from Essential Algebra through to Calculus 3. Explore clear explanations, interactive tools, downloadable study guides, and more.</p>
+  </section>
+
+  <section id="topics" class="card">
+    <h2>Topics</h2>
+    <p>Browse the topics below to start learning or revising:</p>
+    <ul>
+      <li><a href="#algebra">Essential Algebra</a></li>
+      <li><a href="#precalculus">Pre-Calculus</a></li>
+      <li><a href="#calculus1">Calculus 1</a></li>
+      <li><a href="#calculus2">Calculus 2</a></li>
+      <li><a href="#calculus3">Calculus 3</a></li>
+    </ul>
+  </section>
+
+  <section id="algebra" class="card">
+    <h3>Essential Algebra</h3>
+    <p>Fundamentals of algebra, including expressions, equations, inequalities, factorisation, and functions.</p>
+    <button class="mark-studied-btn" data-topic="algebra">Mark as studied</button>
+  </section>
+
+  <section id="precalculus" class="card">
+    <h3>Pre-Calculus</h3>
+    <p>Advanced algebra topics, trigonometry, exponential and logarithmic functions.</p>
+    <button class="mark-studied-btn" data-topic="precalculus">Mark as studied</button>
+  </section>
+
+  <section id="calculus1" class="card">
+    <h3>Calculus 1</h3>
+    <p>Limits, continuity, derivatives, and introductory differentiation techniques.</p>
+    <button class="mark-studied-btn" data-topic="calculus1">Mark as studied</button>
+  </section>
+
+  <section id="calculus2" class="card">
+    <h3>Calculus 2</h3>
+    <p>Integration, techniques of integration, series and sequences.</p>
+    <button class="mark-studied-btn" data-topic="calculus2">Mark as studied</button>
+  </section>
+
+  <section id="calculus3" class="card">
+    <h3>Calculus 3</h3>
+    <p>Multivariable calculus, partial derivatives, multiple integrals, and vector calculus.</p>
+    <button class="mark-studied-btn" data-topic="calculus3">Mark as studied</button>
+  </section>
+
+  <section id="interactive-tools" class="card">
+    <h2>Interactive Tools</h2>
+    <p>Use these tools to explore mathematical concepts interactively:</p>
+
+    <div style="margin-bottom: 1.5rem;">
+      <h3>Numerical Derivative Calculator</h3>
+      <label for="funcInput">Enter function \( f(x) \) (use x as variable):</label>
+      <input type="text" id="funcInput" placeholder="e.g. x^2 + 3*x + 2" />
+      <label for="pointInput">Calculate derivative at x =</label>
+      <input type="number" id="pointInput" value="1" step="any" />
+      <button id="calcDerivBtn">Calculate</button>
+      <p id="derivResult"></p>
+    </div>
+
+    <div>
+      <h3>Integral Approximation (Riemann Sum)</h3>
+      <label for="intFuncInput">Enter function \( f(x) \):</label>
+      <input type="text" id="intFuncInput" placeholder="e.g. x^3" />
+      <label for="intLower">Lower limit (a):</label>
+      <input type="number" id="intLower" value="0" step="any" />
+      <label for="intUpper">Upper limit (b):</label>
+      <input type="number" id="intUpper" value="1" step="any" />
+      <label for="intSteps">Number of steps:</label>
+      <input type="number" id="intSteps" value="100" min="1" />
+      <button id="calcIntBtn">Calculate Approximation</button>
+      <p id="intResult"></p>
+    </div>
+  </section>
+
+  <section id="resources" class="card">
+    <h2>Resources & Downloads</h2>
+    <p>Access free notes and downloadable study guides below. Support us via donations or affiliate purchases.</p>
+    <ul>
+      <li><a href="#" target="_blank" rel="noopener">Essential Algebra Notes (PDF)</a></li>
+      <li><a href="#" target="_blank" rel="noopener">Calculus 1 Study Guide (PDF)</a></li>
+      <li><a href="#" target="_blank" rel="noopener">Calculus 2 Cheat Sheet (PDF)</a></li>
+      <li><a href="#" target="_blank" rel="noopener">Calculus 3 Formula Sheet (PDF)</a></li>
+    </ul>
+    <div style="margin-top:1rem;">
+      <strong>Support this free resource:</strong><br />
+      <a href="https://ko-fi.com/yourprofile" target="_blank" rel="noopener" style="display:inline-block;margin-right:1rem;">
+        <img src="https://cdn.ko-fi.com/cdn/kofi5.png?v=3" alt="Donate on Ko-fi" style="height:36px;" />
+      </a>
+      <a href="#" target="_blank" rel="noopener" style="color:var(--accent-colour);">Recommended Calculator (Affiliate Link)</a>
+    </div>
+  </section>
+
+  <section id="blog" class="card">
+    <h2>Blog & Updates</h2>
+    <article>
+      <h3>Welcome to Math Help Hub!</h3>
+      <p>We’ll regularly post new tips, tutorials, and study advice here. Stay tuned!</p>
+    </article>
+    <article>
+      <h3>How to Use the Interactive Derivative Calculator</h3>
+      <p>Type in your function and the point where you want the derivative evaluated, then hit calculate.</p>
+    </article>
+  </section>
+
+  <section id="faq" class="card">
+    <h2>Frequently Asked Questions</h2>
+    <ul>
+      <li><strong>Q:</strong> Is this site free to use?<br /><strong>A:</strong> Yes! All core materials are free, and donations help keep it running.</li>
+      <li><strong>Q:</strong> Can I request help on specific problems?<br /><strong>A:</strong> Use the contact form below to send your questions.</li>
+      <li><strong>Q:</strong> Are there live tutors?<br /><strong>A:</strong> No live sessions; this is a self-paced resource.</li>
+    </ul>
+  </section>
+
+  <section id="glossary" class="card">
+    <h2>Glossary of Terms</h2>
+    <ul>
+      <li><strong>Derivative:</strong> The rate at which a function changes at any point.</li>
+      <li><strong>Integral:</strong> The area under the curve of a function.</li>
+      <li><strong>Limit:</strong> The value a function approaches as the input approaches some point.</li>
+      <li><strong>Function:</strong> A relation where each input has exactly one output.</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>Contact / Q&amp;A</h2>
+    <p>Have questions? Submit them here and you will receive a reply via email.</p>
+    <form id="contactForm" action="https://formspree.io/f/yourformid" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required placeholder="Your name" />
+      <label for="email">Email</label>
+      <input id="email" name="_replyto" type="email" required placeholder="Your email" />
+      <label for="question">Question or message</label>
+      <textarea id="question" name="question" rows="5" required placeholder="Type your question here"></textarea>
+      <input type="submit" value="Send Question" />
+    </form>
+  </section>
+
+  <section id="extra-features" class="card">
+    <h2>Search Topics & Track Your Progress</h2>
+    <input type="search" id="searchInput" placeholder="Search topics or keywords..." style="padding:0.5rem; width:100%; border-radius: 8px; border: 1px solid #444; margin-bottom: 1rem; background: #263238; color: #eee;" />
+    <p>Mark topics as studied by clicking the button below each topic.</p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2025 Math Help Hub — All rights reserved.
+</footer>
+
+<script>
+  // Mark as studied buttons logic with localStorage
+  document.querySelectorAll('.mark-studied-btn').forEach(button => {
+    const topic = button.dataset.topic;
+    // Load saved state
+    if (localStorage.getItem('studied-' + topic) === 'true') {
+      button.textContent = 'Studied ✓';
+      button.disabled = true;
+      button.style.backgroundColor = '#388e3c';
+      button.style.color = '#fff';
+      button.style.cursor = 'default';
+    }
+
+    button.addEventListener('click', () => {
+      localStorage.setItem('studied-' + topic, 'true');
+      button.textContent = 'Studied ✓';
+      button.disabled = true;
+      button.style.backgroundColor = '#388e3c';
+      button.style.color = '#fff';
+      button.style.cursor = 'default';
+    });
+  });
+
+  // Simple derivative calculator using numeric difference
+  document.getElementById('calcDerivBtn').addEventListener('click', () => {
+    const funcInput = document.getElementById('funcInput').value.trim();
+    const xVal = parseFloat(document.getElementById('pointInput').value);
+    const h = 0.0001;
+
+    if (!funcInput || isNaN(xVal)) {
+      document.getElementById('derivResult').textContent = 'Please enter a valid function and
